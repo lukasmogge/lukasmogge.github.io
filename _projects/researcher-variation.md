@@ -1,7 +1,7 @@
 ---
 title: "The sources of researcher variation in Economics"
 authors: "With Nick Huntington-Klein, Claus C. Pörtner (lead authors) and the Many Economists Collaborative on Researcher Variation"
-status: "Accepted at <em>Journal of Economic Literature</em>"
+status: "Forthcoming in the <em>Journal of Economic Literature</em>"
 importance: 1
 category: Meta science and many-researcher projects
 ---

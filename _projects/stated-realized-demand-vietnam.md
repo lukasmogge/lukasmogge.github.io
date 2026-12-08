@@ -1,7 +1,7 @@
 ---
 title: "Stated and realized demand for parametric rainfall insurance among rice farmers in Vietnam"
 authors: "With Julian Roeckert, Emmanuel Nshakira-Rukundo, and Kati Kraehnert"
-status: "Under review at <em>Geneva Papers on Risk and Insurance – Issues and Practice</em>"
+status: "Revise and resubmit at the <em>Geneva Papers on Risk and Insurance – Issues and Practice</em>"
 importance: 5
 category: Weather risk, risk management, and assistance
 ---
